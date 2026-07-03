@@ -1,0 +1,1 @@
+WebSocket connection to 'wss://environment-can-identifier-bathroom.trycloudflare.com/_next/webpack-hmr?id=yUlxGNBa5gIQ4s5pKPjdK' failed
